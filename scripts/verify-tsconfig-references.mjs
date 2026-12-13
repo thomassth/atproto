@@ -28,6 +28,7 @@ const projects = JSON.parse(
   execFileSync('pnpm', ['ls', '--recursive', '--depth=-1', '--json'], {
     cwd: root,
     encoding: 'utf8',
+    shell: process.platform === 'win32',
   }),
 ).filter((p) => p.path !== root)
 

@@ -47,14 +47,14 @@
     "vitest": "^5.1.1"
   },
   "scripts": {
-    "lex:gen": "lex gen-api --yes ./src/client ./lexicons/com/atproto/*/* ./lexicons/app/bsky/*/* ./lexicons/chat/bsky/*/* ./lexicons/tools/ozone/*/* ./lexicons/com/germnetwork/*",
+    "lex:gen": "lex gen-api --yes ./src/client ./lexicons/com ./lexicons/app ./lexicons/chat ./lexicons/tools",
     "lex:install": "lex-installer install",
     "postlex:install": "pnpm run lex:gen",
     "lex:update": "lex-installer update",
     "postlex:update": "pnpm run lex:gen",
     "codegen:lex": "pnpm run lex:install --ci",
     "codegen:code": "node ./scripts/generate-code.js",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "build": "tsc --build tsconfig.build.json",
     "test": "vitest run"
   }

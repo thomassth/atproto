@@ -51,7 +51,7 @@
     "lex:update": "lex-installer update",
     "postlex:update": "pnpm run lex:build",
     "codegen:lex": "pnpm run lex:install --ci",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "build": "tsc --build tsconfig.build.json",
     "test": "vitest run"
   }

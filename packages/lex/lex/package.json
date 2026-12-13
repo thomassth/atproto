@@ -52,8 +52,8 @@
     "vitest": "^5.1.1"
   },
   "scripts": {
-    "codegen:lex": "./bin/lex build --override --indexFile --lexicons ./lexicons --out ./tests/lexicons --lib @atproto/lex-schema",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "codegen:lex": "node ./bin/lex build --override --indexFile --lexicons ./lexicons --out ./tests/lexicons --lib @atproto/lex-schema",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "build": "tsc --build tsconfig.build.json",
     "test": "vitest run"
   }

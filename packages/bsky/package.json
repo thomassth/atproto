@@ -111,7 +111,7 @@
     "lex:update": "lex update",
     "postlex:update": "pnpm run lex:build",
     "codegen:lex": "pnpm run lex:install --ci",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "build": "tsc --build tsconfig.build.json",
     "verify:import": "node --input-type=module -e \"import '@atproto/bsky'\"",
     "start": "node --enable-source-maps dist/bin.js",
