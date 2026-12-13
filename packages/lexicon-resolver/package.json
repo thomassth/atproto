@@ -48,7 +48,7 @@
   "scripts": {
     "test": "vitest run",
     "build": "tsc --build tsconfig.build.json",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "lex:build": "lex build --clear --indexFile --lib @atproto/lex-schema",
     "lex:install": "lex install",
     "postlex:install": "pnpm run lex:build",

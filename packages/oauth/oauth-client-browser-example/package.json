@@ -64,7 +64,7 @@
     "lex:update": "lex update",
     "postlex:update": "pnpm run lex:build",
     "codegen:lex": "pnpm run lex:install --ci",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "build:ui": "vite build --emptyOutDir",
     "build": "pnpm run build:ui -- ignore additional npm args",
     "dev": "vite --port 8080 --host 127.0.0.1"

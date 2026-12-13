@@ -88,7 +88,7 @@
     "strtok3": "^10.3.5",
     "uint8arrays": "^5.0.0",
     "undici": "^8.12.2",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@atproto-labs/did-resolver": "workspace:^",
@@ -117,7 +117,7 @@
     "postlex:update": "pnpm run lex:build",
     "codegen:lex": "pnpm run lex:install --ci",
     "codegen:templates": "node ./scripts/build.templates.js",
-    "prebuild": "pnpm run '/^(codegen:.+)$/'",
+    "prebuild": "pnpm run \"/^(codegen:.+)$/\"",
     "build": "tsc --build tsconfig.build.json",
     "verify:import": "node --input-type=module -e \"import '@atproto/pds'\"",
     "dev": "node ./scripts/build.templates.js --watch",
